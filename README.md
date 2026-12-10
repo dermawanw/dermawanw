@@ -43,6 +43,6 @@
 ---
 
 ### Tech Stack
-- **Languages:** Python, C, TypeScript, HTML/CSS
+- **Languages:** Python, C, C++, TypeScript, HTML/CSS
 - **ML & Vision:** PyTorch, Ultralytics YOLO (v5/v8), scikit-learn
 - **Workflow:** Jupyter Notebook, Git, Linux / WSL
