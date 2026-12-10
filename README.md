@@ -27,7 +27,7 @@ Currently open to **AI/ML Engineering internships** (remote or international).
 <!-- Optional: Remove this section if you prefer a purely text-based profile -->
 ### GitHub Stats
 
-![Rizal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dermawanw&show_icons=true&hide_border=true&rank_icon=github)
+![Rizal's GitHub Stats](./profile/stats.svg)
 
 ---
 
