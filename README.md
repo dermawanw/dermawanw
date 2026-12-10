@@ -33,5 +33,5 @@ Currently open to **AI/ML Engineering internships** (remote or international).
 
 ### Contact
 
-* **Email:** `[your-email@example.com]`
+* **Email:** `rizaldermwanw@gmail.com`
 * **LinkedIn:** `[https://linkedin.com/in/your-profile]`
