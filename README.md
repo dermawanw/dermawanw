@@ -1,30 +1,37 @@
-# Rizal Dermawan Wally
+### Rizal Dermawan Wally
 
-Computer Science undergraduate focusing on AI / Machine Learning engineering.
-Open to AI/ML internships (remote and international).
+Computer Science undergraduate focusing on **AI Engineering & Machine Learning**, learning through hands-on experimentation.  
+Currently open to **AI/ML Engineering internships** (remote or international).
 
-## Selected Projects
+---
 
-- **[Kepler Exoplanet Hunter](https://github.com/dermawanw/kepler-exoplanet-hunter)**: Classifies NASA Kepler objects as confirmed planets vs. false positives. Leakage-aware LightGBM baseline (grouped CV, PR-AUC 0.951) compared against a dual-branch 1D-CNN on raw light curves, with error analysis.
-- **[Lunar Landing Site Selector](https://github.com/dermawanw/lunar-landing-site-selector)**: Coarse-to-fine landing-site pipeline: DEM slope/roughness screening, fine-tuned YOLO11n crater detection (test mAP@0.5 0.744), and georeferenced image + DEM fusion, with an Apollo 17 ablation.
-- **[JARVIS](https://github.com/dermawanw/jarvis)**: Fully local voice and Obsidian RAG assistant (Ollama, ChromaDB) with a QLoRA-fine-tuned Qwen3-8B. Includes a write-up of a multi-turn tool-calling failure and how I diagnosed it.
-- **[Nutrition Care](https://github.com/dermawanw/nutrition-care)**: Estimates calories and macros from food photos (Nutrition5k); compares EfficientNet-B0 and ResNet-18 (best calorie MAE 54.24). [ASK ME: solo or team project? Is MAE in kcal, on val or test?]
-- **[Titanic ML Baseline](https://github.com/dermawanw/titanic-ml-baseline)**: Reproducible scikit-learn baseline with stratified 5-fold CV (0.802 ± 0.015), error analysis, and a Kaggle submission (best public score 0.770).
+### Selected Projects
 
-## Core Stack
+* **[kepler-exoplanet-hunter](https://github.com/dermawanw/kepler-exoplanet-hunter)** — NASA KOI classification (Confirmed vs. False Positive) using a 5-fold `kepid`-grouped LightGBM baseline (0.9508 PR-AUC) and a dual-branch 1D-CNN on raw light curves (evaluated on 76 validation targets), with error analysis.
+* **[lunar-landing-site-selector](https://github.com/dermawanw/lunar-landing-site-selector)** — 3-stage lunar landing pipeline combining DEM slope/roughness screening, YOLO11n crater detection (0.744 test mAP@0.5), and NAC+DEM fusion with Apollo 17 ablation and 18 unit tests.
+* **[jarvis](https://github.com/dermawanw/jarvis)** — Local voice assistant with Obsidian RAG, 7 tools, a confirmation gate for write actions, and a documented failure case study on multi-turn tool-calling fine-tuning (QLoRA Qwen3-8B, v1 to v3).
+* **[nutrition-care](https://github.com/dermawanw/nutrition-care)** — Calorie and macronutrient estimation from food images (Nutrition5k) comparing ResNet-18 and EfficientNet-B0 (4 outputs; EfficientNet-B0 calorie MAE 54.24, R² 0.8545) with a Streamlit app. *(Team project — `[ASK ME: add your specific role]`)*
+* **[titanic-ml-baseline](https://github.com/dermawanw/titanic-ml-baseline)** — Reproducible Kaggle tabular baseline using scikit-learn pipelines (5-fold stratified CV 0.802 ± 0.015, public score 0.77033), error analysis, and Conda setup.
 
-- **Languages:** Python (primary), C/C++
-- **ML / DL:** PyTorch, scikit-learn, LightGBM, Ultralytics YOLO, QLoRA fine-tuning
-- **Data / science:** pandas, NumPy, SciPy, rasterio, astropy, matplotlib, Plotly
-- **Local LLM apps:** Ollama, ChromaDB, faster-whisper, Gradio, Streamlit
-- **Tooling:** uv, Conda, pytest, ruff, GitHub Actions, Git
+---
 
-Currently learning by building: reproducible experiments, error analysis, and clear documentation.
+### Core Stack
 
-## GitHub Stats (optional, delete this section if you prefer a cleaner profile)
+* **Language:** Python (3.11–3.12)
+* **ML & Deep Learning:** PyTorch, torchvision, Ultralytics (YOLO11n), LightGBM, scikit-learn, QLoRA (Qwen3-8B)
+* **Local AI & Scientific Python:** Ollama, ChromaDB, faster-whisper, Kokoro, pandas, SciPy, rasterio, astropy, lightkurve
+* **Interfaces & Tooling:** Streamlit, Gradio, Plotly, Jupyter, pytest, uv, Conda
 
-<img src="https://github-readme-stats.vercel.app/api?username=dermawanw&show_icons=true&hide_border=true&count_private=false" alt="GitHub stats" height="150" />
+---
 
-## Contact
+<!-- Optional: Remove this section if you prefer a purely text-based profile -->
+### GitHub Stats
 
-[LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · your.email@example.com
+![Rizal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dermawanw&show_icons=true&hide_border=true&rank_icon=github)
+
+---
+
+### Contact
+
+* **Email:** `[your-email@example.com]`
+* **LinkedIn:** `[https://linkedin.com/in/your-profile]`
